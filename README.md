@@ -1,12 +1,12 @@
 # QUASAR downloads
 
-[QUASAR 0.8.0 release](https://github.com/BraD215687/quasar-downloads/releases/tag/v0.8.0)
+[Main runner 0.8.0 release](https://github.com/BraD215687/quasar-downloads/releases/tag/v0.8.0) · [Windows Control 0.8.1 fix](https://github.com/BraD215687/quasar-downloads/releases/tag/v0.8.1)
 
 - **Main Windows PC:** [QUASAR-Runner-0.8.0.exe](https://github.com/BraD215687/quasar-downloads/releases/download/v0.8.0/QUASAR-Runner-0.8.0.exe)
 - **MacBook secondary (Apple silicon):** [Ben 0.8.0 app](https://github.com/BraD215687/ben/releases/download/v0.8.0-mac-preview/Ben-0.8.0-macOS-AppleSilicon.zip)
-- **Existing Windows secondary, Bluetooth:** [QUASAR-Control-0.7.1.exe](https://github.com/BraD215687/quasar-downloads/releases/download/v0.7.0/QUASAR-Control-0.7.1.exe)
+- **Windows secondary, Bluetooth:** [QUASAR-Control-0.8.1.exe](https://github.com/BraD215687/quasar-downloads/releases/download/v0.8.1/QUASAR-Control-0.8.1.exe)
 
-The Windows downloads are replacement EXEs for an existing installation. Keep each beside its existing DLLs; keep the main PC's `bin/models` folder. The 0.8.0 runner adds Wi-Fi for Ben 0.8.0 while retaining the existing Bluetooth controller protocol. There is no new Windows Control binary in this release.
+The Windows downloads are replacement EXEs for an existing installation. Keep each beside its existing DLLs; keep the main PC's `bin/models` folder. The 0.8.0 runner adds Wi-Fi for Ben 0.8.0 while retaining the existing Bluetooth controller protocol. Control 0.8.1 fixes the Windows Bluetooth device picker listing and selecting headphones such as Beats. It lists paired computers only, rejects saved accessory addresses, and requires an explicit choice when several PCs are paired. Replace Control on the Windows secondary, then use **Connections → Refresh**. The main runner does not need another update.
 
 ## Wi-Fi with a Mac secondary
 
@@ -20,4 +20,4 @@ For stretched resolution: **Settings → Capture → Resolution → Save**. For 
 
 Validation: 47 Windows tests passed, with four hardware-dependent tests ignored; 12 menu previews rendered. Full-workspace correctness checks passed, with non-blocking style and unused-code warnings remaining. Mac validation and source are in the [Ben repository](https://github.com/BraD215687/ben). Physical two-computer and MAKCU validation is pending. The Windows EXE remains unsigned; antivirus acceptance is unverified.
 
-This repository hosts compiled downloads. Personal settings, pairing keys, models and logs are not included. Rust inventory artwork belongs to Facepunch Studios and its respective creators. QUASAR is not affiliated with or endorsed by Facepunch Studios.
+This repository hosts compiled downloads and an allowlisted Control source archive. Personal settings, pairing keys, models and logs are not included. Rust inventory artwork belongs to Facepunch Studios and its respective creators. QUASAR is not affiliated with or endorsed by Facepunch Studios.
