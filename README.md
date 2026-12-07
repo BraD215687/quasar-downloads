@@ -2,11 +2,11 @@
 
 [Main runner 0.8.0 release](https://github.com/BraD215687/quasar-downloads/releases/tag/v0.8.0) · [Windows Control 0.8.1 fix](https://github.com/BraD215687/quasar-downloads/releases/tag/v0.8.1)
 
-- **Main Windows PC:** [QUASAR-Runner-0.8.0.exe](https://github.com/BraD215687/quasar-downloads/releases/download/v0.8.0/QUASAR-Runner-0.8.0.exe)
+- **Main Windows PC, complete app:** [QUASAR-Runner-0.8.0-Windows-x64.zip](https://github.com/BraD215687/quasar-downloads/releases/download/v0.8.0/QUASAR-Runner-0.8.0-Windows-x64.zip) — extract the entire ZIP and open `MainPC/QUASAR-Runner-0.8.0.exe`.
 - **MacBook secondary (Apple silicon):** [Ben 0.8.0 app](https://github.com/BraD215687/ben/releases/download/v0.8.0-mac-preview/Ben-0.8.0-macOS-AppleSilicon.zip)
 - **Windows secondary, Bluetooth:** [QUASAR-Control-0.8.1.exe](https://github.com/BraD215687/quasar-downloads/releases/download/v0.8.1/QUASAR-Control-0.8.1.exe)
 
-The Windows downloads are replacement EXEs for an existing installation. Keep each beside its existing DLLs; keep the main PC's `bin/models` folder. The 0.8.0 runner adds Wi-Fi for Ben 0.8.0 while retaining the existing Bluetooth controller protocol. Control 0.8.1 fixes the Windows Bluetooth device picker listing and selecting headphones such as Beats. It lists paired computers only, rejects saved accessory addresses, and requires an explicit choice when several PCs are paired. Replace Control on the Windows secondary, then use **Connections → Refresh**. The main runner does not need another update.
+The complete main-PC ZIP includes the required Microsoft ONNX Runtime, DirectML and C++ DLLs. Keep its EXE and DLLs together; running the standalone EXE from Downloads without these files causes model-loading errors. Imported models and settings stay in your Windows user profile and are not included in the ZIP. [Replacement runner EXE](https://github.com/BraD215687/quasar-downloads/releases/download/v0.8.0/QUASAR-Runner-0.8.0.exe) is available for existing complete installations. Keep the main PC's existing `bin/models` folder. The 0.8.0 runner adds Wi-Fi for Ben 0.8.0 while retaining the existing Bluetooth controller protocol. Control 0.8.1 fixes the Windows Bluetooth device picker listing and selecting headphones such as Beats. It lists paired computers only, rejects saved accessory addresses, and requires an explicit choice when several PCs are paired. Replace Control on the Windows secondary, then use **Connections → Refresh**. The main runner does not need another update.
 
 ## Wi-Fi with a Mac secondary
 
