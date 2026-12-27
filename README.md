@@ -1,20 +1,21 @@
 # QUASAR downloads
 
-[QUASAR 0.9.0 — Menu-only reset](https://github.com/BraD215687/quasar-downloads/releases/tag/v0.9.0)
+[QUASAR 0.10.0 — PowerAim + BLE MAKCU helper](https://github.com/BraD215687/quasar-downloads/releases/tag/v0.10.0)
 
-This release intentionally contains only the preserved menu and recoil pattern data. AI and recoil playback are not connected. Start AI and Setup are disabled.
+Windows preview based on the user-provided C# PowerAim 3.0.0.1 source. Keeps PowerAim's interface, capture, inference and movement calculations, and adds a **2-PC MAKCU** movement method. The PULSAR menu replacement is deferred.
 
-- [Runner EXE](https://github.com/BraD215687/quasar-downloads/releases/download/v0.9.0/QUASAR-Runner-0.9.0.exe) · [complete Runner ZIP](https://github.com/BraD215687/quasar-downloads/releases/download/v0.9.0/QUASAR-Runner-0.9.0-Windows-x64.zip)
-- [Control EXE](https://github.com/BraD215687/quasar-downloads/releases/download/v0.9.0/QUASAR-Control-0.9.0.exe) · [complete Control ZIP](https://github.com/BraD215687/quasar-downloads/releases/download/v0.9.0/QUASAR-Control-0.9.0-Windows-x64.zip)
-- [Matching source](https://github.com/BraD215687/quasar-downloads/releases/download/v0.9.0/QUASAR-0.9.0-Source.zip)
-- [Instructions](https://github.com/BraD215687/quasar-downloads/releases/download/v0.9.0/START-HERE.txt) · [SHA-256 checksums](https://github.com/BraD215687/quasar-downloads/releases/download/v0.9.0/SHA256SUMS.txt) · [Notices](https://github.com/BraD215687/quasar-downloads/releases/download/v0.9.0/THIRD-PARTY-NOTICES.txt)
+- **Main PC:** [complete Runner Windows ZIP](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.0/QUASAR-Runner-0.10.0-Windows-x64.zip). Extract it and keep the inference DLLs beside the EXE. Load your own ONNX model, then select **2-PC MAKCU**. The [separate Runner EXE](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.0/QUASAR-Runner-0.10.0.exe) is a replacement binary for that matching extracted package.
+- **Second PC:** [Control EXE](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.0/QUASAR-Control-0.10.0.exe) or [complete Control ZIP](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.0/QUASAR-Control-0.10.0-Windows-x64.zip). Small Connections window with BLE PC selection, MAKCU COM/baud selection and one Connect/Disconnect button.
+- [Matching source](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.0/QUASAR-0.10.0-Source.zip) · [Instructions](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.0/START-HERE.txt) · [SHA-256 checksums](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.0/SHA256SUMS.txt) · [Notices](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.0/THIRD-PARTY-NOTICES.txt)
 
-Both Windows x64 apps use the same standalone menu crate and preserve the dark/cyan design, fonts, animations, precise sliders and native dragging. The two original numeric recoil table files are unchanged and embedded in each EXE. Loadout/Tuning controls only edit local form values.
+The helper is self-contained and requests **asInvoker / uiAccess=false**. It never installs drivers, services or scheduled tasks, and does not change Windows security settings. Its USB serial driver must already be installed and device access permitted; missing drivers or administrator policy cannot be fixed by this standard-user app.
 
-All previous capture, inference, model loading, targeting/tracking, weapon recognition, overlay, color filtering, networking, pairing, MAKCU/serial, recoil playback and mouse-output code has been removed from this source workspace. No third-party replacement backend has been integrated.
+The main PC needs connectable BLE peripheral support; the helper needs BLE central support. This uses BLE GATT rather than Bluetooth Classic. Normal Windows pairing approval may be needed on both PCs. The helper forwards movement only; existing PowerAim button/wheel behavior is retained.
 
-Apply accepts menu edits. Save stores menu-only values under `%LOCALAPPDATA%/QUASAR/MenuShell-0.9.0/`. No old runtime settings, models or credentials are loaded. The Windows C runtime is linked statically, so no companion runtime DLLs or model folders are needed.
+Validation: **362 upstream app tests, 24 core tests and 9 protocol tests passed**. All 93 files under the upstream AI directory are unchanged. The movement-output function only adds the new routing case. The packaged helper launched non-elevated from an isolated folder without companion DLLs, and its embedded manifest and disconnected UI validation were checked.
 
-Validation: five regression tests passed, strict code checks passed without warnings, both packaged EXEs exited successfully after rendering all three pages at both window sizes (12 renders). All 421 packaged source/license files match the active source, both table hashes match the pre-reset source, and all eight public release assets match local sizes and SHA-256 digests.
+**Hardware validation pending:** actual two-PC pairing, standard-user COM access on the secondary PC, end-to-end MAKCU movement/unplug recovery and latency/jitter. Local GATT advertising reached Started in an unrestricted, elevated test context; that does not prove standard-user BLE access on the secondary PC. No latency improvement is claimed.
 
-macOS distribution is retired. Private models, configuration, pairing credentials, logs, screenshots and local recovery backups are excluded. See included licensing and attribution files.
+Numeric movements are sent once in order without additional smoothing or scaling. Session/sequence checks and bounded queues stop delayed output instead of replaying it. The original license is retained; the YamlDotNet dependency is pinned to patched 18.1.2. See matching source and included notices.
+
+Windows x64 only. macOS remains retired. Models, private configuration, pairing credentials, logs, screenshots and local recovery backups are excluded from public artifacts.
