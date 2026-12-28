@@ -1,10 +1,15 @@
 # QUASAR downloads
 
-## C++ secondary-menu preview
+## C++ menu previews
 
-[Download the native C++ menu EXE](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Control-CPP-Menu-Preview.exe) · [Complete preview ZIP](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Control-CPP-Menu-Preview.zip) · [C++ source](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Control-CPP-Menu-Source.zip) · [Preview checksums](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/CPP-Menu-Preview-SHA256SUMS.txt)
+| PC | EXE | Complete ZIP | Source |
+| --- | --- | --- | --- |
+| Main / Runner | [Download](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Runner-CPP-Menu-Preview.exe) | [Package](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Runner-CPP-Menu-Preview.zip) | [C++](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Runner-CPP-Menu-Source.zip) |
+| Secondary / Control | [Download](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Control-CPP-Menu-Preview.exe) | [Package](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Control-CPP-Menu-Preview.zip) | [C++](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Control-CPP-Menu-Source.zip) |
 
-**Menu only.** Separate secondary-PC prototype with Connection, Models and Diagnostics pages, a native ONNX file picker, resolution/device controls, and a draggable/resizable dark/cyan window. Requests no elevation and needs no .NET runtime. OBS receiving, inference, port discovery and MAKCU output are not connected. This preview does not replace the functional apps below; all eight existing 0.10.1 assets remain unchanged. Matching source, instructions, notices and checksums are included.
+**Menu-only prototypes.** Matching dark/cyan native interfaces. Main-PC pages: Stream, Capture and Diagnostics. Secondary-PC pages: Connection, Models and Diagnostics. Both have draggable/resizable windows and in-memory controls; no .NET runtime or elevation request. OBS control/capture, video transport, inference and MAKCU output are not wired. They do not replace the functional apps below. The existing functional apps and approved secondary menu assets remain unchanged.
+
+[Main preview checksums](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/CPP-Runner-Menu-Preview-SHA256SUMS.txt) · [Secondary preview checksums](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/CPP-Menu-Preview-SHA256SUMS.txt). Instructions, matching source and licenses/notices are included in each package.
 
 ## Current functional apps
 
