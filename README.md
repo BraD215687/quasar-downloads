@@ -1,15 +1,19 @@
 # QUASAR downloads
 
-## C++ menu previews
+## C++ menu previews — Main 0.2 / Secondary 0.1
 
 | PC | EXE | Complete ZIP | Source |
 | --- | --- | --- | --- |
-| Main / Runner | [Download](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Runner-CPP-Menu-Preview.exe) | [Package](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Runner-CPP-Menu-Preview.zip) | [C++](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Runner-CPP-Menu-Source.zip) |
-| Secondary / Control | [Download](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Control-CPP-Menu-Preview.exe) | [Package](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Control-CPP-Menu-Preview.zip) | [C++](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Control-CPP-Menu-Source.zip) |
+| Main / Runner — full settings 0.2 | [Download](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Runner-CPP-Settings-Preview-0.2.exe) | [Package](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Runner-CPP-Settings-Preview-0.2.zip) | [C++](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Runner-CPP-Settings-Source-0.2.zip) |
+| Secondary / Control — connections 0.1 | [Download](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Control-CPP-Menu-Preview.exe) | [Package](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Control-CPP-Menu-Preview.zip) | [C++](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Control-CPP-Menu-Source.zip) |
 
-**Menu-only prototypes.** Matching dark/cyan native interfaces. Main-PC pages: Stream, Capture and Diagnostics. Secondary-PC pages: Connection, Models and Diagnostics. Both have draggable/resizable windows and in-memory controls; no .NET runtime or elevation request. OBS control/capture, video transport, inference and MAKCU output are not wired. They do not replace the functional apps below. The existing functional apps and approved secondary menu assets remain unchanged.
+Main 0.2 replaces the streaming-only layout with AI, Trigger, Recoil, Models, Capture, Overlay, Filters, Keybinds, Profiles, Connections, Settings, Diagnostics and Advanced. Search/Advanced expose all 477 source settings declarations. Complex collections open an item schema where available; full collection editing and engine binding remain pending. Includes exact numeric slider entry, arrow-key steps, native ONNX/color choosers and separate local preview preferences.
 
-[Main preview checksums](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/CPP-Runner-Menu-Preview-SHA256SUMS.txt) · [Secondary preview checksums](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/CPP-Menu-Preview-SHA256SUMS.txt). Instructions, matching source and licenses/notices are included in each package.
+Recoil follows the supplied library: **14 weapons and 26 embedded patterns**, Forge/October 27 selection, matching scope/barrel choices, read-only sample/timing/fire-mode details and explicit Forge fallback when October 27 lacks an entry. Loadout and Tuning fit without scrolling. X/Y control caps at **80%**, FOV at **90**. No graph or pattern-table tab.
+
+**Menu-only prototypes.** Capture, OBS, video transport, inference, automatic weapon detection and MAKCU output are not wired. Source-inventory ranges are display values, not a validated engine configuration contract. Existing functional 0.10.1 apps and secondary 0.1 menu assets remain unchanged. Use Main 0.2 above instead of the obsolete streaming-only main preview.
+
+[Main 0.2 instructions](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/CPP-Runner-Settings-Preview-0.2-README.md) · [Main 0.2 checksums](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/CPP-Runner-Settings-Preview-0.2-SHA256SUMS.txt) · [Secondary checksums](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/CPP-Menu-Preview-SHA256SUMS.txt). Matching source, build instructions and licenses/notices are included. Native Windows x64, static CRT, embedded asInvoker/uiAccess=false manifest; no installer or .NET runtime requirement. Build, page renders and UI checks passed; no hardware or latency improvement is claimed.
 
 ## Current functional apps
 
