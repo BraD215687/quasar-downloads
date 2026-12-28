@@ -1,5 +1,13 @@
 # QUASAR downloads
 
+## C++ secondary-menu preview
+
+[Download the native C++ menu EXE](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Control-CPP-Menu-Preview.exe) · [Complete preview ZIP](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Control-CPP-Menu-Preview.zip) · [C++ source](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/QUASAR-Control-CPP-Menu-Source.zip) · [Preview checksums](https://github.com/BraD215687/quasar-downloads/releases/download/v0.10.1/CPP-Menu-Preview-SHA256SUMS.txt)
+
+**Menu only.** Separate secondary-PC prototype with Connection, Models and Diagnostics pages, a native ONNX file picker, resolution/device controls, and a draggable/resizable dark/cyan window. Requests no elevation and needs no .NET runtime. OBS receiving, inference, port discovery and MAKCU output are not connected. This preview does not replace the functional apps below; all eight existing 0.10.1 assets remain unchanged. Matching source, instructions, notices and checksums are included.
+
+## Current functional apps
+
 [QUASAR 0.10.1 — BLE forwarding and connection test](https://github.com/BraD215687/quasar-downloads/releases/tag/v0.10.1)
 
 Windows preview based on the user-provided C# PowerAim 3.0.0.1 source. Keeps PowerAim's interface, capture, inference and movement calculations, and adds a **2-PC MAKCU** movement method. The PULSAR menu replacement is deferred.
