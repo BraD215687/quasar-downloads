@@ -1,26 +1,30 @@
 # QUASAR downloads
 
-[Current Windows release: QUASAR 0.11.0](https://github.com/BraD215687/quasar-downloads/releases/tag/v0.11.0)
+[Current Windows release: QUASAR 0.11.1 — switch fix](https://github.com/BraD215687/quasar-downloads/releases/tag/v0.11.1)
 
-| PC | Recommended download |
+**Already using 0.11.0?** Download the [small replacement Runner EXE](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.1/QUASAR-Runner-0.11.1.exe), place it beside your existing `backend` folder, and launch it instead of the old Runner. It works with the existing 0.11.0 backend. No secondary-PC update is required for this fix.
+
+The switches were sending decimal strings that the backend rejected with “Expected an on/off value.” The frontend now sends the required `1` / `0`. The compiled menu passed switch-on/switch-off checks against both backend versions, including acknowledgements and actual backend state. UI layout and C# implementation/movement calculations are unchanged.
+
+| PC | Fresh installation |
 | --- | --- |
-| Main PC / Runner | [Complete Windows x64 ZIP](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.0/QUASAR-Runner-0.11.0-Windows-x64.zip) |
-| Secondary PC / Control | [Portable EXE](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.0/QUASAR-Control-0.11.0.exe) or [complete ZIP](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.0/QUASAR-Control-0.11.0-Windows-x64.zip) |
+| Main PC / Runner | [Complete Windows x64 ZIP](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.1/QUASAR-Runner-0.11.1-Windows-x64.zip) |
+| Secondary PC / Control | [Portable EXE](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.1/QUASAR-Control-0.11.1.exe) or [complete ZIP](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.1/QUASAR-Control-0.11.1-Windows-x64.zip) |
 
-**On the main PC, extract the complete Runner ZIP and open `MainPC/QUASAR-Runner-0.11.0.exe`. Keep its `backend` folder intact.** The [separate Runner EXE](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.0/QUASAR-Runner-0.11.0.exe) is a replacement frontend binary for that extracted package, not a standalone engine.
+Extract the full Runner ZIP and open `MainPC/QUASAR-Runner-0.11.1.exe`. Keep the `backend` folder intact. The small Runner EXE requires an existing extracted package; it is not a standalone engine. No models are bundled.
 
-The C++ main menu now controls a local C#/.NET PowerAim backend: model loading, capture selection, supported live settings, aim profile/key, overlays, color filters, Start/Stop, table recoil, BLE control and Save. Main-PC inference keeps the existing PowerAim engine, with DirectML GPU or CPU execution. Secondary Control retains the standard-user BLE-to-MAKCU helper.
+The C++ main menu controls the existing local C#/.NET PowerAim engine: model loading, capture selection, supported settings, profile/key, overlays, color filters, Start/Stop, table recoil, BLE and Save. Inference remains on the main PC using DirectML or CPU. Secondary Control relays movement through BLE to MAKCU.
 
-Models → choose your ONNX and wait for Ready. Connections → select **2-PC MAKCU** and **Connect BLE**; connect the secondary Control app to the approved PC and its MAKCU port. Enable the desired feature and press **Start AI**. Recoil alone does not require a model; aim/trigger/detection overlays do. Startup and model changes never resume output automatically.
+Models → select ONNX and wait for Ready. Connections → choose **2-PC MAKCU** and **Connect BLE**; connect Control to the approved main PC and MAKCU COM port. Enable the desired feature and press **Start AI**. Startup/model changes never automatically resume output. Recoil alone does not require a model.
 
-Recoil has 14 weapons / 26 embedded Forge and October 27 entries, explicit fallback, matching attachment/sensitivity scaling, full-cycle/release resets, an 80% X/Y cap and 60–90 game FOV. No adjacent pattern directory is needed. Legacy recorded/image/neural recoil is excluded in native mode to prevent duplicate compensation.
+Recoil includes 14 weapons / 26 embedded Forge and October 27 entries, explicit fallback, attachment/sensitivity scaling, full-cycle/release reset, an 80% X/Y cap and 60–90 game FOV. Legacy recorded/image/neural recoil is excluded in native mode to prevent duplicate compensation.
 
-The packaged smoke test verified 367 live settings/status fields. Unavailable controls are disabled. The 477-entry source inventory is not a claim of complete legacy editor parity. OBS network streaming, Wi-Fi transport, automatic weapon template detection, stretched-resolution overrides and separate horizontal/vertical aim gains remain unavailable. This update retains the existing BLE transport and main-PC vision.
+There are 367 live settings/status fields; unsupported fields are disabled. This is not complete legacy editor parity. OBS Virtual Camera is a local video-input option. OBS network streaming, Wi-Fi transport, automatic weapon detection, stretched-resolution overrides and separate horizontal/vertical aim gains are not implemented.
 
-All three executable manifests request **asInvoker / uiAccess=false**. The packages do not install drivers/services or change security settings. Existing Bluetooth/serial drivers and permitted device access are prerequisites. No models are included. Native settings stay in the current user's LocalAppData/QUASAR/Native-0.11 directory, separate from previous-release settings.
+All executable manifests request **asInvoker / uiAccess=false**. Existing Bluetooth/serial drivers and permitted access are prerequisites. No elevation flow, driver installer, service or security-setting change is included. Settings are stored in the current user's `LocalAppData/QUASAR/Native-0.11` folder.
 
-Validation: **376 app + 24 core + 11 BLE/protocol tests passed**. Final packaged client/backend checks covered process identity/framing, real setting writes, rejected-value restoration, binding, persistence, numeric/null bounds, model errors, CPU inference on a generated zero model/black frame, headless engine construction and pipe-loss shutdown. UI renders/checks and embedded privilege manifests were verified. Two private-model-weight integration tests were excluded. Actual two-PC movement, standard-user hardware access, game model quality, recoil accuracy and BLE delay/jitter still require hardware validation; no performance improvement is claimed.
+Patch validation: compiled frontend/backend switch round trips against 0.11.0 and 0.11.1, numeric-write/rejection/Save, offline UI checks, backend bindings/bounds/persistence/pipe-loss shutdown, ZIP integrity and matching SHA-256 checksums. These checks disable physical output. The unchanged 0.11.0 baseline passed 376 app + 24 core + 11 BLE/protocol tests; two private-model-weight tests were excluded. Actual two-PC movement, standard-user hardware access, model quality, recoil accuracy and BLE delay/jitter still require hardware testing. No performance improvement is claimed.
 
-[Instructions](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.0/START-HERE-0.11.0.txt) · [Matching source](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.0/QUASAR-0.11.0-Source.zip) · [SHA-256 checksums](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.0/SHA256SUMS-0.11.0.txt) · [Notices](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.0/THIRD-PARTY-NOTICES-0.11.0.txt)
+[Instructions](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.1/START-HERE-0.11.1.txt) · [Matching source](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.1/QUASAR-0.11.1-Source.zip) · [SHA-256 checksums](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.1/SHA256SUMS-0.11.1.txt) · [Notices](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.1/THIRD-PARTY-NOTICES-0.11.1.txt)
 
-Runner and Control stay together on one current release page. Use the 0.11.0 links above; older attached previews are superseded. Windows x64 only; macOS remains retired. Private models/configuration, pairing credentials, logs and screenshots are excluded from the public packages.
+Runner and Control remain on one current release page. Use the 0.11.1 links above; older attached assets are superseded. Windows x64 only; macOS remains retired. Public packages exclude private models/configuration, pairing credentials, logs and screenshots.
