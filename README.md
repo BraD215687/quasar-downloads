@@ -1,5 +1,12 @@
 # QUASAR downloads
 
+## Standalone ForgeRecoil 1.0.1 — two-PC MAKCU repair
+
+[Portable EXE](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.1/ForgeRecoil-1.0.1.exe) · [Complete ZIP](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.1/ForgeRecoil-1.0.1-Windows-x64.zip) · [Source](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.1/ForgeRecoil-1.0.1-Source.zip) · [Setup and limits](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.1/ForgeRecoil-1.0.1-README.txt) · [Checksums](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.1/ForgeRecoil-1.0.1-SHA256SUMS.txt) · [Notices](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.1/ForgeRecoil-1.0.1-NOTICES.txt)
+
+Run ForgeRecoil on the secondary PC with MAKCU USB2/COM attached there; USB1 goes to the gaming PC and USB3 to the mouse. Open Connect, select the MAKCU port and click Connect. No main-PC Runner or Bluetooth is needed for this separate pattern app. It fixes firmware identity/baud probing and two-PC button input and embeds a standard-user manifest. An installed serial driver and permitted port access are prerequisites. Build/parser/memory-transport regressions pass; actual two-PC output and standard-user hardware access remain unverified because the physical port test encountered Windows error 21. Existing QUASAR packages below are unchanged.
+
+
 [Current Windows release: QUASAR 0.11.1 — switch fix](https://github.com/BraD215687/quasar-downloads/releases/tag/v0.11.1)
 
 **Already using 0.11.0?** Download the [small replacement Runner EXE](https://github.com/BraD215687/quasar-downloads/releases/download/v0.11.1/QUASAR-Runner-0.11.1.exe), place it beside your existing `backend` folder, and launch it instead of the old Runner. It works with the existing 0.11.0 backend. No secondary-PC update is required for this fix.
